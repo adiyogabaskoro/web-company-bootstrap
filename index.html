@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maharani Savaste</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Animate.css (optional animasi) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        .card-img-top {
+        height: 220px;
+        object-fit: cover;
+        }
+        .card-title {
+        font-weight: bold;
+        }
+        .navbar-custom {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        border-radius: 0 0 1rem 1rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease-in-out;
+        }
+
+        #rooms {
+        scroll-margin-top: 80px; /* atau sesuaikan dengan tinggi navbar kamu */
+        }
+
+        #book {
+        scroll-margin-top: 80px; /* atau sesuaikan dengan tinggi navbar kamu */
+        }
+
+        #contact {
+        scroll-margin-top: 80px; /* atau sesuaikan dengan tinggi navbar kamu */
+        }
+
+        #book label {
+        font-weight: 500;
+        }
+
+        #book .form-control,
+        #book .form-select {
+        border-radius: 8px;
+        }
+
+        #book .btn-warning {
+        background-color: #f8af00;
+        border: none;
+        font-size: 1rem;
+        }
+
+        #book i {
+        font-size: 1.2rem;
+        color: #555;
+        }
+
+
+    </style>
+
+    <script>
+        function explore() {
+            const header = document.getElementById('header');
+            const footer = document.getElementById('footer');
+
+            // Scroll ke footer dulu
+            footer.scrollIntoView({ behavior: 'smooth' });
+
+            // Setelah delay, scroll balik ke header
+            setTimeout(() => {
+            header.scrollIntoView({ behavior: 'smooth' });
+            }, 1000); // delay 3 detik, bisa kamu ubah
+        }
+    </script>
+
+    </head>
+
+    <body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light navbar-custom fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SavasSt</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarnav">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarnav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="#rooms">Rooms</a></li>
+            <li class="nav-item"><a class="nav-link active" href="#book">Book</a></li>
+            <li class="nav-item"><a class="nav-link active" href="#contact">Contact</a></li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+
+<header id="header">
+    <!-- Hero Section -->
+    <section class="position-relative overflow-hidden text-white" style="min-height: 100vh;">
+    <img src="https://b2582219.smushcdn.com/2582219/wp-content/uploads/2023/05/ADP02510-1920x730.webp?lossy=1&strip=1&webp=1"
+        class="position-absolute top-0 start-0 w-100 h-100"
+        style="object-fit: cover; z-index: -1;" alt="Gambar Villa">
+
+<div class="container h-100 d-flex flex-column justify-content-start align-items-start text-start pt-5 animate__animated animate__fadeInUp" style="margin-top: 120px;">
+        <h1 class="display-4 fw-bold">Maharani Savaste</h1>
+        <p class="lead">Nikmati pengalaman menginap tak terlupakan di vila tropis kami.</p>
+        <a href="#" class="btn btn-light btn-lg mt-3 w-75 w-md-50" onclick="explore()">Explore Now</a>
+    </div>
+    </section>
+
+</header>
+
+<!-- Section Rooms -->
+    <section id="rooms" class="py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">Rooms</h2>
+    </div>
+
+    <!-- Kartu-kartu kamar -->
+    <div class="row g-4">
+        <!-- seluruh isi card yang sudah kamu punya tetap di sini -->
+
+    <!-- Kartu-kartu kamar -->
+    <div class="container my-5">
+    <div class="row g-4">
+        <!-- Kamar 1 -->
+        <div class="col-md-4">
+        <div class="card h-100">
+            <img src="https://b2582219.smushcdn.com/2582219/wp-content/uploads/2023/05/ADP02527-1920x730.webp?lossy=1&strip=1&webp=1" class="card-img-top" alt="Suite Tradisional Modern" data-bs-toggle="modal" data-bs-target="#modalKamar1">
+            <div class="card-body text-center">
+            <h5 class="card-title">Villa Maharan</h5>
+            <p class="card-text">Ruangan luas, meemberikan kesan mewah.</p>
+            </div>
+        </div>
+        </div>
+
+        <!-- Kamar 2 -->
+        <div class="col-md-4">
+        <div class="card h-100">
+            <img src="https://b2582219.smushcdn.com/2582219/wp-content/uploads/2023/05/ADP02526-scaled.webp?lossy=1&strip=1&webp=1" class="card-img-top" alt="Kamar Elegan dengan bahan kayu" data-bs-toggle="modal" data-bs-target="#modalKamar2">
+            <div class="card-body text-center">
+            <h5 class="card-title">Kamar Elegan Bahan Kayu</h5>
+            <p class="card-text">Interior kayu alami yang menyejukkan mata.</p>
+            </div>
+        </div>
+        </div>
+
+        <!-- Kamar 3 -->
+        <div class="col-md-4">
+        <div class="card h-100">
+            <img src="https://b2582219.smushcdn.com/2582219/wp-content/uploads/2023/05/ADP02543-1920x730.webp?lossy=1&strip=1&webp=1" class="card-img-top" alt="Vila Tropis dengan Kolam Pribadi" data-bs-toggle="modal" data-bs-target="#modalKamar3">
+            <div class="card-body text-center">
+            <h5 class="card-title">Kamar Tropis View Kolam Renang</h5>
+            <p class="card-text">Privasi penuh dengan nuansa tropis dengan view kolam renang.</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal Kamar 1 -->
+    <div class="modal fade" id="modalKamar1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title">Villa Maharan</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+            <img src="https://b2582219.smushcdn.com/2582219/wp-content/uploads/2023/05/ADP02527-1920x730.webp?lossy=1&strip=1&webp=1" class="img-fluid mb-3">
+            <p>Kitchen dan ruangan keluarga untuk berkumpul dengan orang tersayang</p>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal Kamar 2 -->
+    <div class="modal fade" id="modalKamar2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title">Kamar Elegan Bernuansa Alam</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+            <img src="https://b2582219.smushcdn.com/2582219/wp-content/uploads/2023/05/ADP02526-scaled.webp?lossy=1&strip=1&webp=1" class="img-fluid mb-3">
+            <p>Dengan nuansa kayu alami dan tanaman, kamar ini memberikan kenyamanan dan ketenangan...</p>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal Kamar 3 -->
+    <div class="modal fade" id="modalKamar3" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title">Vila Tropis dengan Kolam Pribadi</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+            <img src="https://b2582219.smushcdn.com/2582219/wp-content/uploads/2023/05/ADP02543-1920x730.webp?lossy=1&strip=1&webp=1" class="img-fluid mb-3">
+            <p>Vila ini menyajikan ruang terbuka yang menyatu dengan alam, lengkap dengan view kolam renang...</p>
+        </div>
+        </div>
+    </div>
+    </div>
+</div> <!-- akhir row -->
+</section>
+
+    <!-- Section Book -->
+    <section id="book" class="py-5 bg-light">
+    <div class="container">
+        <div class="bg-white shadow p-4 rounded">
+        <div class="row g-3 align-items-center justify-content-center">
+            <!-- Check-in -->
+            <div class="col-md-3">
+            <label for="checkin" class="form-label">Check-in</label>
+            <input type="date" class="form-control" id="checkin">
+            </div>
+            <!-- Check-out -->
+            <div class="col-md-3">
+            <label for="checkout" class="form-label">Check-out</label>
+            <input type="date" class="form-control" id="checkout">
+            </div>
+            <!-- Guest / Room -->
+            <div class="col-md-3">
+            <label class="form-label">Room & Guest</label>
+            <select class="form-select">
+                <option>1 Room, 1 Guest</option>
+                <option>1 Room, 2 Guests</option>
+                <option>2 Rooms, 4 Guests</option>
+            </select>
+            </div>
+            <!-- Button -->
+            <div class="col-md-3 d-flex align-items-end">
+            <button class="btn btn-warning w-100 fw-bold">BOOK NOW</button>
+            </div>
+        </div>
+
+        <div class="row mt-4 align-items-center justify-content-between">
+            <!-- Special Rates -->
+            <div class="col-md-3 d-flex align-items-center">
+            <i class="bi bi-tag-fill me-2"></i>
+            <select class="form-select">
+                <option>Special Rates (AAA, Govt, ...)</option>
+                <option>None</option>
+                <option>Military</option>
+                <option>Government</option>
+            </select>
+            </div>
+            <!-- Use Points -->
+            <div class="col-md-2 d-flex align-items-center">
+            <i class="bi bi-coin me-2"></i>
+            <div class="form-check mb-0">
+                <input class="form-check-input" type="checkbox" id="usePoints">
+                <label class="form-check-label" for="usePoints">Use Points</label>
+            </div>
+            </div>
+            <!-- Accessible Room -->
+            <div class="col-md-2 d-flex align-items-center">
+            <i class="bi bi-wheelchair me-2"></i>
+            <div class="form-check mb-0">
+                <input class="form-check-input" type="checkbox" id="accessible">
+                <label class="form-check-label" for="accessible">Accessible Room</label>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="fw-bold text-center mb-4">Contact Us</h2>
+        <div class="row">
+        <div class="col-md-6 mb-4">
+            <h5>Alamat</h5>
+            <p>Jl. Pantai Tropis No. 7, Bali, Indonesia</p>
+            <h5>Telepon</h5>
+            <p>+62 812-3456-7890</p>
+            <h5>Email</h5>
+            <p>info@maharanisavaste.com</p>
+            <h5>Instagram</h5>
+            <p>maharani_savaste</p>
+        </div>
+        <div class="col-md-6">
+            <form>
+            <div class="mb-3">
+                <label for="namaContact" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="namaContact">
+            </div>
+            <div class="mb-3">
+                <label for="pesan" class="form-label">Pesan</label>
+                <textarea class="form-control" id="pesan" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-success">Kirim Pesan</button>
+            </form>
+        </div>
+        </div>
+    </div>
+    </section>
+
+<footer id="footer">
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <p class="mb-0">&copy; 2025 Maharani Savaste. All rights reserved.</p>
+    </div>
+    </footer>
+</footer>
+
+
+    </body>
+    </html>
